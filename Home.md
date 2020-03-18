@@ -16,5 +16,7 @@ Untuk mengeksekusi Javascript sebagai bahasa server diperlukan engine yang cepat
 4.       Sekarang kalian restart computer kalian agar node js dapat terinstall dengan sempurna
 
 -Cantumkan hasil instalasi berupa screenshot versi nodejs dan npm yang berhasil dipasang
+(https://user-images.githubusercontent.com/62322498/76934221-4de65780-6921-11ea-8e3d-d7b2697f2b38.jpg)
+
 
 
