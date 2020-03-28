@@ -1,3 +1,5 @@
+Buatlah file dengan nama "halaman-utama.html yang berisi :
+Maka hasilnya akan seperti ini: 
 Langkah-langkah menginstall Angular :
 1. Buka Command Prompt atau Klik Windows+R lalu ketik cmd enter.
 ![image](https://user-images.githubusercontent.com/62322498/77820723-daa9c600-7116-11ea-82d5-8cf7cf0c6b4a.png)
