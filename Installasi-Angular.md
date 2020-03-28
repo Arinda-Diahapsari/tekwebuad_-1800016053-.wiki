@@ -5,4 +5,5 @@ Langkah-langkah menginstall Angular :
 3. Ketik perintah **npm -v** untuk melihat apakah npm sudah terinstall atau belum, karena syarat untuk mengintsall angular harus ada npm dan nodejs.
 (https://user-images.githubusercontent.com/62322498/77820317-ea73db00-7113-11ea-938a-ee354f20c292.png)
 4. Setelah itu, masukkan perintah **npm install -g @angular/cli** untuk menginstall angular.
+(https://user-images.githubusercontent.com/62322498/77820359-56eeda00-7114-11ea-92f6-a13441d74ff9.png)
 5. Jika sudah selesai menginstall, masukkan perintah **ng version** untuk melihat angularnya sudah terinstall atau belum.
