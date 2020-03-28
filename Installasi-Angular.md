@@ -1,7 +1,9 @@
-Buatlah file dengan nama "halaman-utama.html yang berisi :
+**Buatlah file dengan nama "halaman-utama.html yang berisi :**
 ![image](https://user-images.githubusercontent.com/62322498/77820882-30cb3900-7118-11ea-9393-3e5183a8d6f6.png)
 Maka hasilnya akan seperti ini: 
-Langkah-langkah menginstall Angular :
+![image](https://user-images.githubusercontent.com/62322498/77820896-4e989e00-7118-11ea-9a24-9fbcb4030dab.png)
+
+**Langkah-langkah menginstall Angular :**
 1. Buka Command Prompt atau Klik Windows+R lalu ketik cmd enter.
 ![image](https://user-images.githubusercontent.com/62322498/77820723-daa9c600-7116-11ea-82d5-8cf7cf0c6b4a.png)
 2. Lalu ketik perintah **node -v** untuk melihat apakah sudah menginstall nodejs atau belum.
