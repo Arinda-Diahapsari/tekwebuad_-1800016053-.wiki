@@ -1,0 +1,13 @@
+1. Buatlah halaman baru di project angular kalian kemarin masing masing (dengan perintah ng generate )
+2. Buatlah navigasi ke halaman baru tersebut dan juga navigasi untuk kembali
+3. Push hasil pekerjaan diatas ke github masing masing
+
+Langkah-langkah
+1. Buatlah component baru dengan perintah ng generate component pages/home, Seperti contoh dibawah ini.
+2. Maka akan tampil pages baru dengan nama yang sudah kalian buat sebelumnya.
+3. Lalu kalian buka app.module.ts untuk melihat import dan deklrasi yang sudah dibuat kemudian copy import tersebut ke app-routing.module.ts.
+4. Kemudian pada app routing.module.ts paste yang sudah di copy sebelumnya, setelah itu buatlah path dengan nama component Home,Student, dan Teacher. seperti contoh dibawah ini.
+5. Pada app.component.html buatlah link.
+6. Pada isi link kalian bisa buat isi sesuai dengan keinginan kalian.
+7. Selanjutnya buka command prompt(windows+R lalu ketik cmd) kemudian cari letak file yang kalian simpan, masukkan perintah ng serve setelah itu copy localhostnya dan paste pada newbrowser.
+8. Lakukan push dengan perintah git commit -m "update" setelah itu perintah git push origin master seprti dibawah ini.
