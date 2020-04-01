@@ -23,3 +23,4 @@ Langkah-langkah
 ![image](https://user-images.githubusercontent.com/62322498/78168574-635b9580-747a-11ea-9226-ee55e9f3dffe.png)
 
 8. Lakukan push dengan perintah git commit -m "update" setelah itu perintah git push origin master seprti dibawah ini.
+![image](https://user-images.githubusercontent.com/62322498/78168954-e846af00-747a-11ea-9b33-934f45434c3a.png)
