@@ -7,6 +7,8 @@ Langkah-langkah
 ![image](https://user-images.githubusercontent.com/62322498/78166866-aec07480-7477-11ea-86bf-2274a90e6f8c.png)
 
 2. Maka akan tampil pages baru dengan nama yang sudah kalian buat sebelumnya.
+![image](https://user-images.githubusercontent.com/62322498/78167126-21315480-7478-11ea-8fb0-2b242d6abcfc.png)
+
 3. Lalu kalian buka app.module.ts untuk melihat import dan deklrasi yang sudah dibuat kemudian copy import tersebut ke app-routing.module.ts.
 4. Kemudian pada app routing.module.ts paste yang sudah di copy sebelumnya, setelah itu buatlah path dengan nama component Home,Student, dan Teacher. seperti contoh dibawah ini.
 5. Pada app.component.html buatlah link.
