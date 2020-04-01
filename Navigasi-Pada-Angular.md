@@ -20,4 +20,6 @@ Langkah-langkah
 
 6. Pada isi link kalian bisa buat isi sesuai dengan keinginan kalian.
 7. Selanjutnya buka command prompt(windows+R lalu ketik cmd) kemudian cari letak file yang kalian simpan, masukkan perintah ng serve setelah itu copy localhostnya dan paste pada newbrowser.
+![image](https://user-images.githubusercontent.com/62322498/78168574-635b9580-747a-11ea-9226-ee55e9f3dffe.png)
+
 8. Lakukan push dengan perintah git commit -m "update" setelah itu perintah git push origin master seprti dibawah ini.
