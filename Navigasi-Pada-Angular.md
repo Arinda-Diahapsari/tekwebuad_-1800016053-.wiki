@@ -13,7 +13,11 @@ Langkah-langkah
 ![image](https://user-images.githubusercontent.com/62322498/78167506-ca784a80-7478-11ea-972b-eb004719d278.png)
 
 4. Kemudian pada app routing.module.ts paste yang sudah di copy sebelumnya, setelah itu buatlah path dengan nama component Home,Student, dan Teacher. seperti contoh dibawah ini.
+![image](https://user-images.githubusercontent.com/62322498/78167842-59856280-7479-11ea-923f-c32d6739e9ba.png)
+
 5. Pada app.component.html buatlah link.
+![image](https://user-images.githubusercontent.com/62322498/78167842-59856280-7479-11ea-923f-c32d6739e9ba.png)
+
 6. Pada isi link kalian bisa buat isi sesuai dengan keinginan kalian.
 7. Selanjutnya buka command prompt(windows+R lalu ketik cmd) kemudian cari letak file yang kalian simpan, masukkan perintah ng serve setelah itu copy localhostnya dan paste pada newbrowser.
 8. Lakukan push dengan perintah git commit -m "update" setelah itu perintah git push origin master seprti dibawah ini.
