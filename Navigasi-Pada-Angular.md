@@ -16,7 +16,7 @@ Langkah-langkah
 ![image](https://user-images.githubusercontent.com/62322498/78167842-59856280-7479-11ea-923f-c32d6739e9ba.png)
 
 5. Pada app.component.html buatlah link.
-![image](https://user-images.githubusercontent.com/62322498/78167842-59856280-7479-11ea-923f-c32d6739e9ba.png)
+![image](https://user-images.githubusercontent.com/62322498/78168324-ef20f200-7479-11ea-855a-d436b232c999.png)
 
 6. Pada isi link kalian bisa buat isi sesuai dengan keinginan kalian.
 7. Selanjutnya buka command prompt(windows+R lalu ketik cmd) kemudian cari letak file yang kalian simpan, masukkan perintah ng serve setelah itu copy localhostnya dan paste pada newbrowser.
